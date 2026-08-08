@@ -110,6 +110,7 @@ namespace PrpoertysAPI.Models.DL
                     else
                     {
                         return dtdata = null;
+                        //https://api.celitix.com/rest/sms/sendsms
                     }
                 }
 
@@ -413,7 +414,7 @@ namespace PrpoertysAPI.Models.DL
             else
             {
                 Res.Successcode = "0";
-                Res.Msg = "OTP sending process can't be done because MobileNo not found.";
+                Res.Msg = "OTP sending process can't be done because MobileNo not found. 0ea6395b85XX";
             }
 
             return Res;
@@ -438,8 +439,8 @@ namespace PrpoertysAPI.Models.DL
         {
             ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
 
-            string apiUrl = "https://api.celitix.com/rest/sms/sendsms"; // your actual API URL
-            string apiKey = "0ea6395b85XX"; // your real API key
+            string apiUrl = "https://www.api.celitix.com/rest/sms/sendsms"; // your actual API URL
+            string apiKey = " 149303300358356463460606565563599600"; // your real API key only for git demo but real is working on server
 
             // 1️⃣ Prepare request JSON
             var smsData = new
